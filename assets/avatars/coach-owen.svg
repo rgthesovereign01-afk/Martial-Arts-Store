@@ -1,0 +1,11 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g-coach-owen" x1="0" y1="0" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a2038"/><stop offset="1" stop-color="#3c4c7d"/>
+    </linearGradient></defs>
+  <rect width="480" height="480" fill="url(#g-coach-owen)"/>
+  <circle cx="240" cy="240" r="150" fill="#ffffff" fill-opacity="0.04"/>
+  <circle cx="240" cy="185" r="62" fill="#ffffff" fill-opacity="0.14"/>
+  <path d="M120 400 C120 310 175 268 240 268 C305 268 360 310 360 400 Z" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="240" y="252" font-family="'Koulen', sans-serif" font-size="46" fill="#ffffff" fill-opacity="0.85" text-anchor="middle">OT</text>
+</svg>

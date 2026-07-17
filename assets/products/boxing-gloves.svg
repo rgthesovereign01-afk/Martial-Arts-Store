@@ -1,0 +1,21 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g-boxing-gloves" x1="0" y1="0" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#20222a"/>
+      <stop offset="1" stop-color="#5b5b63"/>
+    </linearGradient>
+    <radialGradient id="g-boxing-gloves-vign" cx="50%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#g-boxing-gloves)"/>
+  <rect width="480" height="480" fill="url(#g-boxing-gloves-vign)"/>
+  <circle cx="240" cy="225" r="150" fill="#e11010" opacity="0.12"/>
+  <g transform="translate(90,90)">
+  <g stroke="#ffffff" stroke-opacity="0.92" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M70 190 C 60 140 80 70 140 60 C 190 52 220 90 215 140 L 215 220 C 215 250 190 270 160 270 L 120 270 C 90 270 75 250 70 220 Z"/></g>
+  <g stroke="#ffffff" stroke-opacity="0.92" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="90" y1="150" x2="200" y2="150"/></g>
+  <g stroke="#ffffff" stroke-opacity="0.92" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="95" y1="185" x2="195" y2="185"/></g>
+  </g>
+  <text x="24" y="452" font-family="'Space Mono', monospace" font-size="15" letter-spacing="2" fill="#ffffff" fill-opacity="0.55">PRO GLOVES 14OZ</text>
+</svg>

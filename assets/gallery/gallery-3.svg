@@ -1,0 +1,7 @@
+<svg width="480" height="320" viewBox="0 0 480 320" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="g-gallery-3" x1="0" y1="0" x2="480" y2="320" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#20222a"/><stop offset="1" stop-color="#5b5b63"/>
+  </linearGradient></defs>
+  <rect width="480" height="320" fill="url(#g-gallery-3)"/>
+  <rect x="80" y="300" width="34" height="120" fill="#fff" fill-opacity="0.35"/><rect x="140" y="200" width="34" height="220" fill="#fff" fill-opacity="0.35"/><rect x="200" y="260" width="34" height="160" fill="#fff" fill-opacity="0.35"/><rect x="260" y="160" width="34" height="260" fill="#fff" fill-opacity="0.35"/><rect x="320" y="280" width="34" height="140" fill="#fff" fill-opacity="0.35"/><rect x="380" y="220" width="34" height="200" fill="#fff" fill-opacity="0.35"/>
+</svg>

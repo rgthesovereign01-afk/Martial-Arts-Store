@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+	<title>Martial — Programs, Coaches &amp; Events | Martial Arts Co.</title>
+	<meta name="description" content="Training programs, coaches, events, and gallery across six martial arts disciplines." />
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,700;0,900;1,400&family=Koulen&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="css/reset.css" />
+	<link rel="stylesheet" href="css/tokens.css" />
+	<link rel="stylesheet" href="css/global.css" />
+	<link rel="stylesheet" href="css/animations.css" />
+	<link rel="stylesheet" href="css/components.css" />
+	<link rel="stylesheet" href="css/martial.css" />
+</head>
+
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<div class="scrim" data-scrim></div>
+
+	<header class="site-header" data-nav>
+		<div class="container nav-inner">
+			<a href="index.html" class="brand" aria-label="Martial Arts Co. — home">
+				<span class="brand-mark">M<span class="brand-mark-accent">/</span>A</span>
+				<span class="brand-word">MARTIAL <em>ARTS CO.</em></span>
+			</a>
+
+			<nav class="primary-nav" aria-label="Primary">
+				<ul>
+					<li><a href="index.html" class="nav-link" >Home</a></li>
+					<li><a href="martial.html" class="nav-link" aria-current="page">Martial</a></li>
+					<li><a href="shop.html" class="nav-link" >Store</a></li>
+					<li><a href="news.html" class="nav-link" >News</a></li>
+				</ul>
+			</nav>
+
+			<div class="nav-actions">
+				<button class="icon-btn" type="button" data-search-trigger aria-haspopup="dialog" aria-expanded="false" aria-controls="search-overlay" aria-label="Search">
+					<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="8.8" cy="8.8" r="6.8"/><line x1="18" y1="18" x2="13.6" y2="13.6"/></svg>
+				</button>
+
+				<div class="profile-menu">
+					<button class="icon-btn" type="button" data-profile-trigger aria-haspopup="menu" aria-expanded="false" aria-controls="profile-dropdown" aria-label="Account menu">
+						<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="6.8" r="3.6"/><path d="M3 17c1.2-3.8 3.9-5.8 7-5.8s5.8 2 7 5.8"/></svg>
+					</button>
+					<div class="dropdown" id="profile-dropdown" role="menu" data-profile-dropdown hidden>
+						<a href="#" class="dropdown-item" role="menuitem"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="5.4" r="2.8"/><path d="M2.4 13.6c1-3 3.1-4.6 5.6-4.6s4.6 1.6 5.6 4.6"/></svg>Profile</a>
+						<a href="#" class="dropdown-item" role="menuitem"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg>Dashboard</a>
+						<a href="#" class="dropdown-item" role="menuitem"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M2 5.5 8 2l6 3.5-6 3.5-6-3.5Z"/><path d="M2 5.5V11l6 3.5 6-3.5V5.5"/><path d="M8 9v5.5"/></svg>Orders</a>
+						<a href="#" class="dropdown-item" role="menuitem"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M4 2h8v12l-4-2.4L4 14V2Z"/></svg>Saved Items</a>
+						<a href="#" class="dropdown-item" role="menuitem"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="2.3"/><path d="M8 2v1.4M8 12.6V14M14 8h-1.4M3.4 8H2M12.2 3.8l-1 1M4.8 11.2l-1 1M12.2 12.2l-1-1M4.8 4.8l-1-1"/></svg>Settings</a>
+						<a href="#" class="dropdown-item" role="menuitem"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M8 2.4a3 3 0 0 0-3 3v2.4L3.6 10.4h8.8L11 7.8V5.4a3 3 0 0 0-3-3Z"/><path d="M6.6 12.8a1.4 1.4 0 0 0 2.8 0"/></svg>Notifications</a>
+						<a href="#" class="dropdown-item" role="menuitem"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="6.2"/><path d="M6.2 6.2a1.8 1.8 0 1 1 2.6 1.6c-.7.4-.8.8-.8 1.6" stroke-linecap="round"/><circle cx="8" cy="11.6" r=".2" fill="currentColor"/></svg>Help Center</a>
+						<div class="dropdown-divider"></div>
+						<a href="#" class="dropdown-item is-danger" role="menuitem"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3.2H3.2v9.6h3.2"/><path d="M6.8 8h6.8"/><path d="M11.4 5.4 14 8l-2.6 2.6"/></svg>Logout</a>
+					</div>
+				</div>
+
+				
+
+				<button class="icon-btn menu-toggle" type="button" data-menu-trigger aria-haspopup="true" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+					<span class="bar"></span>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+		<div class="mobile-menu-head">
+			<span class="brand-word">MARTIAL <em>ARTS CO.</em></span>
+		</div>
+		<nav aria-label="Mobile">
+			<ul>
+				<li><a href="index.html" class="nav-link" >Home</a></li>
+				<li><a href="martial.html" class="nav-link" aria-current="page">Martial</a></li>
+				<li><a href="shop.html" class="nav-link" >Store</a></li>
+				<li><a href="news.html" class="nav-link" >News</a></li>
+			</ul>
+		</nav>
+		<div class="mobile-menu-socials">
+			<a class="social-icon" href="https://facebook.com/martialartsco" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M10.4 5.2H9V4c0-.5.3-.6.6-.6h.8V1.4h-1.6C6.9 1.4 6 2.5 6 4.1v1.1H4.6v2.1H6V14h3V7.3h1.6l.3-2.1Z"/></svg></a>
+			<a class="social-icon" href="https://instagram.com/martialarts.co" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.8" y="1.8" width="12.4" height="12.4" rx="3.4"/><circle cx="8" cy="8" r="3"/><circle cx="11.6" cy="4.4" r=".6" fill="currentColor" stroke="none"/></svg></a>
+			<a class="social-icon" href="https://x.com/martialartsco" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M1.6 1.6l5 6.7-5.2 6.1h1.6l4.4-5.1 3.6 5.1H14l-5.3-7 4.9-5.8h-1.6L8 6.4 4.8 1.6H1.6Z"/></svg></a>
+			<a class="social-icon" href="https://youtube.com/@martialartsco" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.6" y="3.6" width="12.8" height="8.8" rx="2.4"/><path d="M7 6.4v3.2l2.8-1.6L7 6.4Z" fill="currentColor" stroke="none"/></svg></a>
+			<a class="social-icon" href="https://linkedin.com/company/martialartsco" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.8" y="1.8" width="12.4" height="12.4" rx="2"/><line x1="4.6" y1="6.6" x2="4.6" y2="11"/><circle cx="4.6" cy="4.6" r=".3" fill="currentColor"/><path d="M7.4 11V6.6M7.4 8.4c0-1 .8-1.8 1.8-1.8s1.8.8 1.8 1.8V11"/></svg></a>
+			<a class="social-icon" href="https://discord.gg/martialartsco" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3.2 4.8c1.6-.8 2.6-.9 2.6-.9l.3.6a9 9 0 0 1 3.8 0l.3-.6s1 .1 2.6.9c1 2 1.4 4.4 1.2 6.6 0 0-1.1 1-3 1.2l-.5-1.1M4.5 11.5l-.5 1.1c-1.9-.2-3-1.2-3-1.2C.8 9.2 1.2 6.8 2.2 4.8" /><ellipse cx="6.1" cy="8.6" rx=".9" ry="1"/><ellipse cx="9.9" cy="8.6" rx=".9" ry="1"/></svg></a>
+		</div>
+	</div>
+
+	<div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Site search" data-search-overlay hidden>
+		<div class="search-overlay-inner">
+			<div class="search-field">
+				<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="8.8" cy="8.8" r="6.8"/><line x1="18" y1="18" x2="13.6" y2="13.6"/></svg>
+				<input type="text" data-search-input placeholder="Search products, articles, disciplines…" aria-label="Search the site" autocomplete="off" />
+				<button type="button" data-search-close class="search-kbd">Esc</button>
+			</div>
+			<div class="search-results" data-search-results></div>
+		</div>
+	</div>
+
+<main id="main">
+
+	<section class="page-hero" data-theme="steel">
+		<div class="page-hero-rings" aria-hidden="true">
+			<span style="width:520px;height:520px;right:-160px;top:-120px;"></span>
+			<span style="width:340px;height:340px;right:-40px;top:20px;"></span>
+		</div>
+		<div class="container page-hero-inner reveal">
+			<span class="eyebrow">The Martial Program</span>
+			<h1 class="heading-solid" style="font-size:clamp(36px,6vw,68px)">Six disciplines. <em>One dojo.</em></h1>
+			<p>Structured programs, real instructors, and a training calendar built around six martial arts — from first stance to competition mat.</p>
+			<div class="hero-cta-row" style="margin-top:26px">
+				<a href="#programs" class="btn btn-primary">See Training Programs</a>
+				<a href="#membership" class="btn btn-outline">View Membership</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- FEATURED MARTIAL ARTS -->
+	<section class="section container">
+		<div class="section-head reveal">
+			<span class="eyebrow">Featured Martial Arts</span>
+			<h2 class="heading-solid" style="font-size:clamp(28px,3.6vw,44px)">Choose <em>your</em> discipline.</h2>
+		</div>
+		<div class="disciplines-grid">
+			<article class="discipline-card reveal" data-reveal-group="ma-disc" id="kendo">
+				<div class="glow" aria-hidden="true"></div>
+				<span class="num">01</span><h3>Kendo</h3>
+				<p>Full bogu armor sparring with bamboo shinai — precision over power.</p>
+				<a href="shop.html">Shop Kendo gear →</a>
+			</article>
+			<article class="discipline-card reveal" data-reveal-group="ma-disc" id="boxing">
+				<div class="glow" aria-hidden="true"></div>
+				<span class="num">02</span><h3>Boxing</h3>
+				<p>Pad work, bag rounds, and live sparring built around footwork fundamentals.</p>
+				<a href="shop.html">Shop Boxing gear →</a>
+			</article>
+			<article class="discipline-card reveal" data-reveal-group="ma-disc" id="taekwondo">
+				<div class="glow" aria-hidden="true"></div>
+				<span class="num">03</span><h3>Taekwondo</h3>
+				<p>Olympic-style sparring with a strong focus on kicking mechanics.</p>
+				<a href="shop.html">Shop Taekwondo gear →</a>
+			</article>
+			<article class="discipline-card reveal" data-reveal-group="ma-disc" id="muay-thai">
+				<div class="glow" aria-hidden="true"></div>
+				<span class="num">04</span><h3>Muay Thai</h3>
+				<p>Clinch work, elbows, and shin conditioning — the art of eight limbs.</p>
+				<a href="shop.html">Shop Muay Thai gear →</a>
+			</article>
+			<article class="discipline-card reveal" data-reveal-group="ma-disc" id="bjj">
+				<div class="glow" aria-hidden="true"></div>
+				<span class="num">05</span><h3>Brazilian Jiu-Jitsu</h3>
+				<p>Gi and no-gi grappling, taught around a belt curriculum built for adults.</p>
+				<a href="shop.html">Shop BJJ gear →</a>
+			</article>
+			<article class="discipline-card reveal" data-reveal-group="ma-disc" id="karate">
+				<div class="glow" aria-hidden="true"></div>
+				<span class="num">06</span><h3>Karate</h3>
+				<p>Kata, kumite, and grading panels from white belt through black.</p>
+				<a href="shop.html">Shop Karate gear →</a>
+			</article>
+		</div>
+	</section>
+
+	<!-- TRAINING PROGRAMS -->
+	<section class="section container" id="programs">
+		<div class="section-head reveal">
+			<span class="eyebrow">Training Programs</span>
+			<h2 class="heading-solid" style="font-size:clamp(28px,3.6vw,44px)">Pick a <em>track</em>.</h2>
+			<p class="section-sub">Every program runs across all six disciplines — swap styles without switching plans.</p>
+		</div>
+		<div class="program-grid">
+			<div class="card program-card reveal" data-reveal-group="programs">
+				<span class="level">Ages 6–12</span>
+				<h3>Youth Foundations</h3>
+				<ul>
+					<li>2x weekly, 45-minute classes</li>
+					<li>Belt/rank progression tracking</li>
+					<li>Discipline &amp; focus curriculum</li>
+				</ul>
+				<div class="price">$79<span>/mo</span></div>
+				<a href="#membership" class="btn btn-outline btn-block">Enroll a Youth</a>
+			</div>
+			<div class="card program-card reveal" data-reveal-group="programs">
+				<span class="level">All Levels</span>
+				<h3>Adult General</h3>
+				<ul>
+					<li>Unlimited classes, any discipline</li>
+					<li>Open mat access</li>
+					<li>Monthly technique seminars</li>
+				</ul>
+				<div class="price">$129<span>/mo</span></div>
+				<a href="#membership" class="btn btn-outline btn-block">Enroll as Adult</a>
+			</div>
+			<div class="card program-card reveal" data-reveal-group="programs">
+				<span class="level">Invite / Trial</span>
+				<h3>Competitive Team</h3>
+				<ul>
+					<li>Sanctioned tournament prep</li>
+					<li>1-on-1 coaching blocks</li>
+					<li>Strength &amp; conditioning access</li>
+				</ul>
+				<div class="price">$189<span>/mo</span></div>
+				<a href="#membership" class="btn btn-outline btn-block">Request Trial</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- EVENTS -->
+	<section class="section container" id="events">
+		<div class="section-head reveal">
+			<span class="eyebrow">Upcoming Events</span>
+			<h2 class="heading-solid" style="font-size:clamp(28px,3.6vw,44px)">Mark the <em>calendar</em>.</h2>
+		</div>
+		<div class="event-list">
+			<div class="event-row reveal" data-reveal-group="events">
+				<div class="event-date"><span class="day">14</span><span class="mon">Aug</span></div>
+				<div class="event-info"><h3>Regional Kendo Grading</h3><p>Kyu &amp; Dan promotion panel — open to all ranks. Main dojo floor.</p></div>
+				<a href="#" class="btn btn-sm btn-outline">Register</a>
+			</div>
+			<div class="event-row reveal" data-reveal-group="events">
+				<div class="event-date"><span class="day">02</span><span class="mon">Sep</span></div>
+				<div class="event-info"><h3>Boxing Smoker Night</h3><p>Amateur sparring exhibition, three-round bouts, spectators welcome.</p></div>
+				<a href="#" class="btn btn-sm btn-outline">Register</a>
+			</div>
+			<div class="event-row reveal" data-reveal-group="events">
+				<div class="event-date"><span class="day">21</span><span class="mon">Sep</span></div>
+				<div class="event-info"><h3>Taekwondo Invitational</h3><p>Full-contact point sparring across all youth and adult brackets.</p></div>
+				<a href="#" class="btn btn-sm btn-outline">Register</a>
+			</div>
+			<div class="event-row reveal" data-reveal-group="events">
+				<div class="event-date"><span class="day">10</span><span class="mon">Oct</span></div>
+				<div class="event-info"><h3>BJJ Belt Testing</h3><p>Quarterly promotion evaluation for blue through black belt candidates.</p></div>
+				<a href="#" class="btn btn-sm btn-outline">Register</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- COACHES -->
+	<section class="section container" id="coaches">
+		<div class="section-head reveal">
+			<span class="eyebrow">Coaches / Instructors</span>
+			<h2 class="heading-solid" style="font-size:clamp(28px,3.6vw,44px)">Trained by <em>competitors</em>.</h2>
+		</div>
+		<div class="coach-grid">
+			<article class="card coach-card reveal" data-reveal-group="coaches">
+				<div class="card-media"><img src="assets/avatars/coach-akira.svg" alt="Coach Akira Kimura" loading="lazy"></div>
+				<h3>Akira Kimura</h3><span class="role">Kendo — 5th Dan</span>
+				<div class="tags"><span class="badge badge-outline">Kendo</span><span class="badge badge-outline">Iaido</span></div>
+			</article>
+			<article class="card coach-card reveal" data-reveal-group="coaches">
+				<div class="card-media"><img src="assets/avatars/coach-maya.svg" alt="Coach Maya Reyes" loading="lazy"></div>
+				<h3>Maya Reyes</h3><span class="role">Boxing — Head Coach</span>
+				<div class="tags"><span class="badge badge-outline">Boxing</span><span class="badge badge-outline">Conditioning</span></div>
+			</article>
+			<article class="card coach-card reveal" data-reveal-group="coaches">
+				<div class="card-media"><img src="assets/avatars/coach-diego.svg" alt="Coach Diego Santos" loading="lazy"></div>
+				<h3>Diego Santos</h3><span class="role">Muay Thai — Kru</span>
+				<div class="tags"><span class="badge badge-outline">Muay Thai</span><span class="badge badge-outline">Clinch</span></div>
+			</article>
+			<article class="card coach-card reveal" data-reveal-group="coaches">
+				<div class="card-media"><img src="assets/avatars/coach-nari.svg" alt="Coach Nari Park" loading="lazy"></div>
+				<h3>Nari Park</h3><span class="role">Taekwondo — 4th Dan</span>
+				<div class="tags"><span class="badge badge-outline">Taekwondo</span><span class="badge badge-outline">Sparring</span></div>
+			</article>
+			<article class="card coach-card reveal" data-reveal-group="coaches">
+				<div class="card-media"><img src="assets/avatars/coach-owen.svg" alt="Coach Owen Teller" loading="lazy"></div>
+				<h3>Owen Teller</h3><span class="role">BJJ — Black Belt</span>
+				<div class="tags"><span class="badge badge-outline">BJJ</span><span class="badge badge-outline">No-Gi</span></div>
+			</article>
+			<article class="card coach-card reveal" data-reveal-group="coaches">
+				<div class="card-media"><img src="assets/avatars/coach-lena.svg" alt="Coach Lena Kwan" loading="lazy"></div>
+				<h3>Lena Kwan</h3><span class="role">Karate — 3rd Dan</span>
+				<div class="tags"><span class="badge badge-outline">Karate</span><span class="badge badge-outline">Kata</span></div>
+			</article>
+		</div>
+	</section>
+
+	<!-- GALLERY -->
+	<section class="section container">
+		<div class="section-head reveal">
+			<span class="eyebrow">Gallery</span>
+			<h2 class="heading-solid" style="font-size:clamp(28px,3.6vw,44px)">Life on the <em>mat</em>.</h2>
+		</div>
+		<div class="gallery-grid">
+			<div class="gallery-item reveal" data-reveal-group="gallery"><img src="assets/gallery/gallery-1.svg" alt="Training session" loading="lazy"><span class="cap">Open mat — Thursdays</span></div>
+			<div class="gallery-item reveal" data-reveal-group="gallery"><img src="assets/gallery/gallery-2.svg" alt="Sparring round" loading="lazy"><span class="cap">Sparring round, Boxing</span></div>
+			<div class="gallery-item reveal" data-reveal-group="gallery"><img src="assets/gallery/gallery-3.svg" alt="Belt testing" loading="lazy"><span class="cap">Belt testing day</span></div>
+			<div class="gallery-item reveal" data-reveal-group="gallery"><img src="assets/gallery/gallery-4.svg" alt="Kendo drill" loading="lazy"><span class="cap">Kendo footwork drill</span></div>
+			<div class="gallery-item reveal" data-reveal-group="gallery"><img src="assets/gallery/gallery-5.svg" alt="Pad work" loading="lazy"><span class="cap">Pad work, Muay Thai</span></div>
+			<div class="gallery-item reveal" data-reveal-group="gallery"><img src="assets/gallery/gallery-6.svg" alt="Youth class" loading="lazy"><span class="cap">Youth Foundations class</span></div>
+			<div class="gallery-item reveal" data-reveal-group="gallery"><img src="assets/gallery/gallery-7.svg" alt="Grading panel" loading="lazy"><span class="cap">Grading panel</span></div>
+			<div class="gallery-item reveal" data-reveal-group="gallery"><img src="assets/gallery/gallery-8.svg" alt="Tournament day" loading="lazy"><span class="cap">Tournament day</span></div>
+		</div>
+	</section>
+
+	<!-- MEMBERSHIP CTA -->
+	<section class="container" style="padding-bottom:clamp(60px,8vw,120px)" id="membership">
+		<div class="membership-band ghost-heading reveal-scale">
+			<span class="ghost-word" aria-hidden="true">JOIN</span>
+			<div class="membership-band-inner">
+				<span class="eyebrow" style="justify-content:center;margin-inline:auto">Membership</span>
+				<h2 style="font-size:clamp(30px,4.4vw,52px)">One plan. <em>Six disciplines.</em></h2>
+				<p>Starting at $79/mo. No long-term contract — cancel or pause any time from your dashboard.</p>
+				<div class="btn-row">
+					<a href="#programs" class="btn btn-primary">Compare Programs</a>
+					<a href="shop.html" class="btn btn-outline">Browse the Store</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<div class="footer-grid">
+				<div>
+					<a href="index.html" class="brand"><span class="brand-mark">M<span class="brand-mark-accent">/</span>A</span><span class="brand-word">MARTIAL <em>ARTS CO.</em></span></a>
+					<p class="footer-blurb">Gear and training for six disciplines, built by people who train in them. Est. on the mat, not in a boardroom.</p>
+					<div class="social-row">
+						<a class="social-icon" href="https://facebook.com/martialartsco" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M10.4 5.2H9V4c0-.5.3-.6.6-.6h.8V1.4h-1.6C6.9 1.4 6 2.5 6 4.1v1.1H4.6v2.1H6V14h3V7.3h1.6l.3-2.1Z"/></svg></a>
+						<a class="social-icon" href="https://instagram.com/martialarts.co" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.8" y="1.8" width="12.4" height="12.4" rx="3.4"/><circle cx="8" cy="8" r="3"/><circle cx="11.6" cy="4.4" r=".6" fill="currentColor" stroke="none"/></svg></a>
+						<a class="social-icon" href="https://x.com/martialartsco" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M1.6 1.6l5 6.7-5.2 6.1h1.6l4.4-5.1 3.6 5.1H14l-5.3-7 4.9-5.8h-1.6L8 6.4 4.8 1.6H1.6Z"/></svg></a>
+						<a class="social-icon" href="https://youtube.com/@martialartsco" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.6" y="3.6" width="12.8" height="8.8" rx="2.4"/><path d="M7 6.4v3.2l2.8-1.6L7 6.4Z" fill="currentColor" stroke="none"/></svg></a>
+						<a class="social-icon" href="https://linkedin.com/company/martialartsco" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1.8" y="1.8" width="12.4" height="12.4" rx="2"/><line x1="4.6" y1="6.6" x2="4.6" y2="11"/><circle cx="4.6" cy="4.6" r=".3" fill="currentColor"/><path d="M7.4 11V6.6M7.4 8.4c0-1 .8-1.8 1.8-1.8s1.8.8 1.8 1.8V11"/></svg></a>
+						<a class="social-icon" href="https://discord.gg/martialartsco" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3.2 4.8c1.6-.8 2.6-.9 2.6-.9l.3.6a9 9 0 0 1 3.8 0l.3-.6s1 .1 2.6.9c1 2 1.4 4.4 1.2 6.6 0 0-1.1 1-3 1.2l-.5-1.1M4.5 11.5l-.5 1.1c-1.9-.2-3-1.2-3-1.2C.8 9.2 1.2 6.8 2.2 4.8" /><ellipse cx="6.1" cy="8.6" rx=".9" ry="1"/><ellipse cx="9.9" cy="8.6" rx=".9" ry="1"/></svg></a>
+					</div>
+				</div>
+				<div>
+					<p class="footer-heading">Explore</p>
+					<ul class="footer-links">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="martial.html">Martial</a></li>
+						<li><a href="shop.html">Store</a></li>
+						<li><a href="news.html">News</a></li>
+					</ul>
+				</div>
+				<div>
+					<p class="footer-heading">Support</p>
+					<ul class="footer-links">
+						<li><a href="#">Help Center</a></li>
+						<li><a href="#">Shipping &amp; Returns</a></li>
+						<li><a href="#">Size Guide</a></li>
+						<li><a href="#">Contact Us</a></li>
+					</ul>
+				</div>
+				<div>
+					<p class="footer-heading">Visit</p>
+					<ul class="footer-links">
+						<li>412 Ridgeback Lane</li>
+						<li>Portland, OR 97209</li>
+						<li>Mon–Sat, 7am–9pm</li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<span>© 2026 Martial Arts Co. All rights reserved.</span>
+				<span><a href="#" style="color:inherit">Privacy</a> · <a href="#" style="color:inherit">Terms</a></span>
+			</div>
+		</div>
+	</footer>
+
+	<script src="js/search-data.js"></script>
+	<script src="js/animations.js"></script>
+	<script src="js/nav.js"></script>
+	<script src="js/search.js"></script>
+	
+</body>
+</html>

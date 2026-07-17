@@ -1,0 +1,58 @@
+/* ==========================================================================
+   DESIGN TOKENS
+   Derived from the original hero compositions (home-page-alteration 1–3).
+   Every color/type/spacing decision on the site traces back to this file —
+   do not hardcode hex values or px sizes in page CSS, reference a token.
+   ========================================================================== */
+
+:root {
+	/* ---- brand color: base ---- */
+	--c-void:        #0b0e17;   /* deepest background */
+	--c-ink:         #10131d;   /* ghost-text / recessed panel fill */
+	--c-panel:       #14182a;   /* card / panel surface, sits above void */
+	--c-panel-raised:#1a1f36;   /* hovered / raised panel */
+
+	/* ---- brand color: accents (one per original hero, reused as page themes) ---- */
+	--c-red:         #e11010;   /* primary brand accent — "fight red" */
+	--c-red-dim:     rgba(225, 16, 16, .41);
+	--c-red-glow:    rgba(225, 16, 16, .35);
+	--c-steel:       #3c4c7d;   /* slide 1 theme — Kendo */
+	--c-steel-dim:   rgba(60, 76, 125, .53);
+	--c-slate:       #969696;   /* slide 2 theme — Boxing */
+	--c-slate-dim:   rgba(150, 150, 150, .53);
+
+	/* ---- text ---- */
+	--c-white:       #ffffff;
+	--c-mist:        rgba(255, 255, 255, .56);   /* connector lines, rules */
+	--c-mute-78:     rgba(255, 255, 255, .78);   /* icons */
+	--c-mute-60:     rgba(255, 255, 255, .60);   /* secondary copy */
+	--c-mute-40:     rgba(255, 255, 255, .40);   /* tertiary / disabled */
+
+	/* ---- type ---- */
+	--f-display: 'Koulen', sans-serif;      /* poster headline face — used with restraint */
+	--f-body:    'Open Sans', sans-serif;   /* body / UI face */
+	--f-mono:    'Space Mono', monospace;   /* spec sheets: price, SKU, stat numbers */
+
+	/* ---- radius scale (new — original had none, cards are a new surface type) ---- */
+	--r-sm:   6px;
+	--r-md:   12px;
+	--r-lg:   20px;
+	--r-pill: 999px;
+
+	/* ---- elevation ---- */
+	--shadow-panel:    0 20px 60px -20px rgba(0, 0, 0, .55);
+	--shadow-panel-sm: 0 10px 30px -12px rgba(0, 0, 0, .5);
+	--shadow-glow-red: 0 0 0 1px rgba(225, 16, 16, .4), 0 12px 40px -8px rgba(225, 16, 16, .45);
+
+	/* ---- motion ---- */
+	--ease-out:      cubic-bezier(.16, 1, .3, 1);
+	--ease-in-out:   cubic-bezier(.65, 0, .35, 1);
+	--dur-fast:      180ms;
+	--dur-base:      420ms;
+	--dur-slow:      720ms;
+
+	/* ---- layout ---- */
+	--container-max: 1320px;
+	--gutter: clamp(20px, 5vw, 65px);
+	--nav-h: 88px;
+}

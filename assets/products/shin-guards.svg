@@ -1,0 +1,21 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g-shin-guards" x1="0" y1="0" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#20222a"/>
+      <stop offset="1" stop-color="#5b5b63"/>
+    </linearGradient>
+    <radialGradient id="g-shin-guards-vign" cx="50%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#g-shin-guards)"/>
+  <rect width="480" height="480" fill="url(#g-shin-guards-vign)"/>
+  <circle cx="240" cy="225" r="150" fill="#e11010" opacity="0.12"/>
+  <g transform="translate(90,90)">
+  <g stroke="#ffffff" stroke-opacity="0.92" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M120 30 C 100 60 95 120 100 180 C 103 220 115 260 130 280 L 175 280 C 185 250 180 210 175 180 C 190 130 185 60 165 30 Z"/></g>
+  <g stroke="#ffffff" stroke-opacity="0.92" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="110" y1="100" x2="180" y2="100"/></g>
+  <g stroke="#ffffff" stroke-opacity="0.92" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"><line x1="108" y1="150" x2="182" y2="150"/></g>
+  </g>
+  <text x="24" y="452" font-family="'Space Mono', monospace" font-size="15" letter-spacing="2" fill="#ffffff" fill-opacity="0.55">SHIN GUARDS</text>
+</svg>
